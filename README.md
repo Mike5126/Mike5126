@@ -11,42 +11,60 @@ Ho Chi Minh City, Vietnam
 
 ## 🌍 About me
 
-I’m Nguyen Quoc Cuong. I teach students how to analyze data with Python and SQL, and I build dashboards to explore questions about customer retention, sales, and delivery performance.
+I’m Nguyen Quoc Cuong, a Data Science undergraduate and programming instructor. I use SQL and Python to check data quality and Power BI to explain changes in sales and customer retention.
 
-I’m looking for a **Data Analyst or Business Intelligence internship** in Ho Chi Minh City or remotely.
+I’m looking for internships in **data analytics, business intelligence, or go-to-market (GTM) systems**. I’m especially interested in improving CRM data quality and testing sales workflows.
+
+## 📊 Selected projects
+
+### [Digital Banking Analytics · COFINFAD](https://github.com/Mike5126/Digital-Banking-Analytics-Cofinfad)
+
+**Should a bank offer discounts to bring customers back?** I cleaned 3.16 million transactions and 48,723 customer profiles with Pandas, then wrote 45 SQL queries in SQLite to explore retention and product adoption.
+
+In November, frequent customers who had been inactive for more than 15 days were **4.87 percentage points** less likely to transact than frequent customers with shorter gaps. I recommended testing a reminder before offering discounts.
+
+### [Olist E-Commerce Analytics](https://github.com/Mike5126/Olist-Ecommerce-Analytics)
+
+**Why did monthly revenue rise 52% while average order value fell 6%?** Delivered orders rose 63%, more than offsetting the decline in order value.
+
+I cleaned and loaded **99,441 orders** into PostgreSQL with Python. I built a four-page Power BI report, documented each KPI, and checked the totals against SQL queries.
+
+### [Credit Card Fraud Detection](https://github.com/Mike5126/credit-card-fraud-detection-ml)
+
+I compared three models on a dataset of 284,807 transactions. On the test set, the selected model correctly flagged **52 fraud cases** and raised **12 false alarms**. I wrote eight automated tests to check data quality, alert thresholds, and prediction consistency.
+
+## 💼 Experience
+
+**Programming Instructor · Algorithmics Vietnam**  
+May 2024 – Present · Ho Chi Minh City
+
+I design hands-on Python and SQL exercises and guide students through machine learning projects. I teach them how to prepare data, choose evaluation metrics, and explain what their models get right and wrong.
 
 ## 🎓 Education
 
 **Ho Chi Minh City University of Transport**  
-Bachelor of Data Science · Expected September 2027
+Bachelor of Data Science · GPA 3.3/4.0 · Expected September 2027
 
-## 💻 Tools I use
+## 💻 Skills and tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-24566B?style=flat-square)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00758F?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-075985?style=flat-square&logo=sqlite&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
 ![DAX](https://img.shields.io/badge/DAX-176B53?style=flat-square)
-![Jupyter](https://img.shields.io/badge/Jupyter-AD4816?style=flat-square&logo=jupyter&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
 
-## 📊 Selected projects
-
-### [Digital banking retention in Colombia](https://github.com/Mike5126/Digital-Banking-Analytics-Cofinfad)
-
-**When is a 90.47% return rate a warning sign?** In November 2023, frequent customers who had gone quiet returned at a higher rate than the rest of the customer base (79.11%), but a lower rate than similarly frequent customers with shorter gaps (95.34%). I recommended testing a reminder before offering discounts.
-
-### [Olist e-commerce analytics](https://github.com/Mike5126/Olist-Ecommerce-Analytics)
-
-I used Python to clean and load **99,441 orders** into PostgreSQL. I built a four-page Power BI report covering sales, customers, deliveries, and sellers, then checked the dashboard totals against SQL queries.
-
-### [Vietnam’s 2018 high school exam results](https://github.com/Mike5126/Exam-Fraud-Investigation-2018)
-
-I compared Z-scores, linear regression, and Isolation Forest to flag unusual score patterns for further review. An unusual score alone doesn’t establish misconduct.
+| Area | Skills |
+| --- | --- |
+| Analytics | Customer segmentation, retention analysis, sales analysis |
+| Reporting | Power BI, DAX, Excel, Tableau, Matplotlib, PowerPoint |
+| Data quality | Data cleaning, validation, KPI documentation, automated testing |
+| Programming | Python, Pandas, NumPy, scikit-learn, SQL, PostgreSQL, SQLite, GitHub |
 
 ## 🤝 Let’s connect
 
-Working on customer analytics or hiring a data intern? [Message me on LinkedIn](https://www.linkedin.com/in/nguyenquoccuong0512/).
+[Connect with me on LinkedIn](https://www.linkedin.com/in/nguyenquoccuong0512/) to discuss a project or internship opportunity.
 
 ---
 
@@ -66,7 +84,7 @@ Working on customer analytics or hiring a data intern? [Message me on LinkedIn](
 <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="52%" alt="Arcade divider">
 </p>
 
-![Tools](https://skillicons.dev/icons?i=python,postgres,mysql,git,cpp)
+![Tools](https://skillicons.dev/icons?i=python,postgres,sqlite,sklearn,github)
 
 ![Profile views](https://komarev.com/ghpvc/?username=Mike5126&color=42C3B4)
 
