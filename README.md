@@ -2,7 +2,7 @@
 
 ![Hi, I'm Cuong Nguyen!](https://readme-typing-svg.demolab.com?font=Jersey+15&size=36&pause=1000&color=42C3B4&center=true&vCenter=true&repeat=false&width=460&lines=Hi%2C+I%27m+Cuong+Nguyen%21)
 
-**Data Science Student · Programming Instructor**  
+**Data analyst · Data Engineer · Programming Instructor**  
 Ho Chi Minh City, Vietnam
 
 [LinkedIn](https://www.linkedin.com/in/nguyenquoccuong0512/) · [All repositories](https://github.com/Mike5126?tab=repositories)
@@ -11,9 +11,9 @@ Ho Chi Minh City, Vietnam
 
 ## 🌍 About me
 
-I’m Nguyen Quoc Cuong, a Data Science undergraduate and programming instructor. I use SQL and Python to check data quality and Power BI to explain changes in sales and customer retention.
+I’m Nguyen Quoc Cuong, a Data Analyst and programming instructor. I use SQL and Python to check data quality and Power BI to explain changes in sales and customer retention.
 
-I’m looking for internships in **data analytics, business intelligence, or go-to-market (GTM) systems**. I’m especially interested in improving CRM data quality and testing sales workflows.
+I work in **Data Analytics, Business Intelligence, and Machine Learning**, with a focus on transforming raw data into actionable insights, building interactive dashboards, and supporting data-driven business decisions.
 
 ## 📊 Selected projects
 
@@ -43,7 +43,7 @@ I design hands-on Python and SQL exercises and guide students through machine le
 ## 🎓 Education
 
 **Ho Chi Minh City University of Transport**  
-Bachelor of Data Science · GPA 3.3/4.0 · Expected September 2027
+Bachelor of Data Science · GPA 3.3/4.0
 
 ## 💻 Skills and tools
 
@@ -69,8 +69,6 @@ Bachelor of Data Science · GPA 3.3/4.0 · Expected September 2027
 ---
 
 <div align="center">
-
-[![Mike5126 GitHub streak](https://streak-stats.demolab.com?user=Mike5126&theme=whatsapp-dark2&card_width=830)](https://github.com/Mike5126)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./snake-dark.svg">
