@@ -57,10 +57,10 @@ Bachelor of Data Science · GPA 3.3/4.0
 
 | Area | Skills |
 | --- | --- |
-| Analytics | Customer segmentation, retention analysis, sales analysis |
+| Analytics | Customer Segmentation, Retention Analysis, Sales Analysis |
 | Reporting | Power BI, DAX, Excel, Tableau, Matplotlib, PowerPoint |
-| Data quality | Data cleaning, validation, KPI documentation, automated testing |
-| Programming | Python, Pandas, NumPy, scikit-learn, SQL, PostgreSQL, SQLite, GitHub |
+| Data quality | Data cleaning, Validation, KPI documentation, Automated Testing |
+| Programming | Python, Pandas, NumPy, Scikit-learn, SQL, PostgreSQL, SQLite, GitHub |
 
 ## 🤝 Let’s connect
 
@@ -86,6 +86,5 @@ Bachelor of Data Science · GPA 3.3/4.0
 
 ![Profile views](https://komarev.com/ghpvc/?username=Mike5126&color=42C3B4)
 
-<sub>Template adapted from <a href="https://github.com/huiishan99">huiishan99</a></sub>
 
 </div>
