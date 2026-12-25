@@ -64,7 +64,7 @@ Bachelor of Data Science · GPA 3.3/4.0
 
 ## 🤝 Let’s connect
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/nguyenquoccuong0512/) to discuss a project or internship opportunity.
+[Connect with me on LinkedIn](https://www.linkedin.com/in/nguyenquoccuong0512/) to exchange ideas, share knowledge, and explore opportunities for collaboration.
 
 ---
 
