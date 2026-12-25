@@ -11,7 +11,7 @@ Ho Chi Minh City, Vietnam
 
 ## 🌍 About me
 
-I’m Nguyen Quoc Cuong, a Data Analyst and programming instructor. I use SQL and Python to check data quality and Power BI to explain changes in sales and customer retention.
+I’m Nguyen Quoc Cuong, a Data Analyst and Programming Instructor. I use SQL and Python to check data quality and Power BI to explain changes in sales and customer retention.
 
 I work in **Data Analytics, Business Intelligence, and Machine Learning**, with a focus on transforming raw data into actionable insights, building interactive dashboards, and supporting data-driven business decisions.
 
