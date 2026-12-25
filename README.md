@@ -1,6 +1,6 @@
 <div align="center">
 
-![Hi, I'm Cuong Nguyen!](https://readme-typing-svg.demolab.com?font=Jersey+15&size=36&pause=1000&color=42C3B4&center=true&vCenter=true&repeat=false&width=460&lines=Hi%2C+I%27m+Cuong+Nguyen%21)
+![Hi, I'm Cuong Nguyen!](https://readme-typing-svg.demolab.com?font=Jersey+15&size=36&pause=1000&color=42C3B4&center=true&vCenter=true&repeat=true&width=460&lines=Hi%2C+I%27m+Cuong+Nguyen%21)
 
 **Data analyst · Data Engineer · Programming Instructor**  
 Ho Chi Minh City, Vietnam
