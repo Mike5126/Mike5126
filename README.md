@@ -15,7 +15,7 @@ I’m Nguyen Quoc Cuong, a Data Analyst and Programming Instructor. I use SQL an
 
 I work in **Data Analytics, Business Intelligence, and Machine Learning**, with a focus on transforming raw data into actionable insights, building interactive dashboards, and supporting data-driven business decisions.
 
-## 📊 Selected projects
+## 📊 Personal projects
 
 ### [Digital Banking Analytics · COFINFAD](https://github.com/Mike5126/Digital-Banking-Analytics-Cofinfad)
 
