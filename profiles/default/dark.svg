@@ -54,12 +54,12 @@
       <rect class="" x="0" y="0" width="504" height="280" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
       
       <text x="12" y="20" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> Mike5126@github </tspan><tspan fill="#3d444d">───────────────────────────────────────</tspan></text>
-<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Uptime: </tspan><tspan fill="#484f58">.............................</tspan><tspan fill="#c9d1d9"> 8 months, 22 days</tspan></text>
-<text x="12" y="56" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Languages: </tspan><tspan fill="#484f58">...</tspan><tspan fill="#c9d1d9"> Jupyter Notebook, HTML, Python, C++, Do…</tspan></text>
+<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Uptime: </tspan><tspan fill="#484f58">.............................</tspan><tspan fill="#c9d1d9"> 8 months, 23 days</tspan></text>
+<text x="12" y="56" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Languages: </tspan><tspan fill="#484f58">...</tspan><tspan fill="#c9d1d9"> C++, HTML, Jupyter Notebook, Python, Do…</tspan></text>
 <text x="12" y="82" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> Contact </tspan><tspan fill="#3d444d">───────────────────────────────────────────────</tspan></text>
 <text x="12" y="100" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. GitHub: </tspan><tspan fill="#484f58">...........................</tspan><tspan fill="#c9d1d9"> github.com/Mike5126</tspan></text>
 <text x="12" y="126" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> GitHub Stats </tspan><tspan fill="#3d444d">──────────────────────────────────────────</tspan></text>
-<text x="12" y="144" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Repos: </tspan><tspan fill="#484f58">...............</tspan><tspan fill="#79c0ff"> 12</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Stars: </tspan><tspan fill="#484f58">................</tspan><tspan fill="#79c0ff"> 8</tspan></text>
+<text x="12" y="144" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Repos: </tspan><tspan fill="#484f58">...............</tspan><tspan fill="#79c0ff"> 12</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Stars: </tspan><tspan fill="#484f58">...............</tspan><tspan fill="#79c0ff"> 12</tspan></text>
 <text x="12" y="162" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Commits: </tspan><tspan fill="#484f58">.............</tspan><tspan fill="#79c0ff"> 68</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Followers: </tspan><tspan fill="#484f58">............</tspan><tspan fill="#79c0ff"> 0</tspan></text>
   
     </g>
@@ -77,17 +77,17 @@
       <g transform="translate(24, 50)">
         <rect x="0" y="0" width="320" height="68" fill="#1e1e1e" rx="4" />
         <rect x="0" y="0" width="3" height="68" fill="#c5ff4a" rx="1" />
-        <text x="12" y="20" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="#c5ff4a">Exam-Fraud-Investigation-2018</text><text x="12" y="38" font-family="'Inter Tight', sans-serif" font-size="10" fill="#7a7a7a">A data-driven investigation of the 2018 Vietnam High School Exam ano…</text><text x="12" y="56" font-family="'Inter Tight', sans-serif" font-size="10" fill="#c5ff4a">Jupyter Notebook  ★ 1  ⑂ 0  Updated Dec 24, 2026</text>
+        <text x="12" y="20" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="#c5ff4a">Mike5126</text><text x="12" y="38" font-family="'Inter Tight', sans-serif" font-size="10" fill="#7a7a7a">No description.</text><text x="12" y="56" font-family="'Inter Tight', sans-serif" font-size="10" fill="#c5ff4a">★ 1  ⑂ 0  Updated Dec 27, 2026</text>
       </g>
       <g transform="translate(24, 126)">
         <rect x="0" y="0" width="320" height="68" fill="#1e1e1e" rx="4" />
         <rect x="0" y="0" width="3" height="68" fill="#c5ff4a" rx="1" />
-        <text x="12" y="20" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="#c5ff4a">Spam-Email-Classifier</text><text x="12" y="38" font-family="'Inter Tight', sans-serif" font-size="10" fill="#7a7a7a">An end-to-end Machine Learning pipeline for spam email classificatio…</text><text x="12" y="56" font-family="'Inter Tight', sans-serif" font-size="10" fill="#c5ff4a">Jupyter Notebook  ★ 1  ⑂ 0  Updated Dec 19, 2026</text>
+        <text x="12" y="20" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="#c5ff4a">CPP-Practice</text><text x="12" y="38" font-family="'Inter Tight', sans-serif" font-size="10" fill="#7a7a7a">No description.</text><text x="12" y="56" font-family="'Inter Tight', sans-serif" font-size="10" fill="#c5ff4a">C++  ★ 1  ⑂ 0  Updated Dec 27, 2026</text>
       </g>
       <g transform="translate(24, 202)">
         <rect x="0" y="0" width="320" height="68" fill="#1e1e1e" rx="4" />
         <rect x="0" y="0" width="3" height="68" fill="#c5ff4a" rx="1" />
-        <text x="12" y="20" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="#c5ff4a">Customer-Shopping-Trends-Analysis</text><text x="12" y="38" font-family="'Inter Tight', sans-serif" font-size="10" fill="#7a7a7a">SQL analysis of 3,900 retail transactions — seasonal demand, locatio…</text><text x="12" y="56" font-family="'Inter Tight', sans-serif" font-size="10" fill="#c5ff4a">★ 1  ⑂ 0  Updated Dec 19, 2026</text>
+        <text x="12" y="20" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="#c5ff4a">Digital-Banking-Analytics-Cofinfad</text><text x="12" y="38" font-family="'Inter Tight', sans-serif" font-size="10" fill="#7a7a7a">Digital banking analytics using 3.16M transactions, customer segment…</text><text x="12" y="56" font-family="'Inter Tight', sans-serif" font-size="10" fill="#c5ff4a">HTML  ★ 1  ⑂ 0  Updated Dec 27, 2026</text>
       </g>
   
   
@@ -136,7 +136,7 @@
     <text x="24" y="32" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ GITHUB METRICS ]</text>
     
         <g transform="translate(24, 48)">
-          <text x="0" y="28" font-family="'JetBrains Mono', monospace" font-size="28" font-weight="300" fill="#c5ff4a">8</text>
+          <text x="0" y="28" font-family="'JetBrains Mono', monospace" font-size="28" font-weight="300" fill="#c5ff4a">12</text>
           <text x="0" y="44" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="500" fill="#7a7a7a" letter-spacing="1.5">STARS</text>
         </g>
         <g transform="translate(138.66666666666669, 48)">
@@ -160,7 +160,7 @@
       
       
     <text x="24" y="32" font-family="'Inter Tight', sans-serif" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ TOP LANGUAGES ]</text>
-    <rect x="24" y="52" width="172" height="8" fill="#c5ff4a" rx="2" /><rect x="196" y="52" width="86" height="8" fill="#3572A5" rx="2" /><rect x="282" y="52" width="28.666666666666664" height="8" fill="#e34c26" rx="2" /><rect x="310.6666666666667" y="52" width="28.666666666666664" height="8" fill="#f34b7d" rx="2" /><rect x="339.33333333333337" y="52" width="28.666666666666664" height="8" fill="#c5ff4a" rx="2" />
+    <rect x="24" y="52" width="172" height="8" fill="#c5ff4a" rx="2" /><rect x="196" y="52" width="86" height="8" fill="#3572A5" rx="2" /><rect x="282" y="52" width="28.666666666666664" height="8" fill="#f34b7d" rx="2" /><rect x="310.6666666666667" y="52" width="28.666666666666664" height="8" fill="#e34c26" rx="2" /><rect x="339.33333333333337" y="52" width="28.666666666666664" height="8" fill="#c5ff4a" rx="2" />
       <g transform="translate(24, 80)">
         <circle cx="6" cy="-4" r="4" fill="#c5ff4a" />
         <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">Jupyter Notebook <tspan fill="#7a7a7a">50%</tspan></text>
@@ -172,13 +172,13 @@
       </g>
     
       <g transform="translate(24, 104)">
-        <circle cx="6" cy="-4" r="4" fill="#e34c26" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">HTML <tspan fill="#7a7a7a">8%</tspan></text>
+        <circle cx="6" cy="-4" r="4" fill="#f34b7d" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">C++ <tspan fill="#7a7a7a">8%</tspan></text>
       </g>
     
       <g transform="translate(196, 104)">
-        <circle cx="6" cy="-4" r="4" fill="#f34b7d" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">C++ <tspan fill="#7a7a7a">8%</tspan></text>
+        <circle cx="6" cy="-4" r="4" fill="#e34c26" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">HTML <tspan fill="#7a7a7a">8%</tspan></text>
       </g>
     
       <g transform="translate(24, 128)">
